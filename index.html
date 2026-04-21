@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+            rel="stylesheet">
+
+        <!-- Ces trois liens link en haut récupèrent en ligne la police que j'utilise pour ma page -->
+
+        <!-- Liaison avec le CSS -->
+        <link rel="stylesheet" href="css/style.css">
+        <script src="script.js" defer></script>
+
+        <title>Carousel Birds</title>
+    </head>
+    <body>
+        <main>
+            <!-- Ici je crée mon conteneur carousel -->
+            <div class="carousel">
+
+                <!-- Ce conteneur slides contient les quatre slides et va défiler pour les afficher chacun à l'écran -->
+                <div class="slides">
+
+                    <!-- 1er slide -->
+                    <div class="slide ara">
+                        <div class="title">
+                            <h1>ARA</h1><hr>
+                            <!-- Le hr est pour la barre verte après le titre sur la page -->
+                        </div>
+                        <p>L'Ara rouge ou Ara Macao, est un grand perroquet
+                            coloré vivant dans les forêts tropicales d'Amérique
+                            centrale et du Sud.</p>
+                    </div>
+
+                    <!-- 2è slide -->
+                    <div class="slide corbeau">
+                        <div class="title">
+                            <h1>CORBEAU</h1><hr>
+                        </div>
+                        <p>Corbeau est un mot ambigu du langage courant qui
+                            peut, en français, désigner différents oiseaux à
+                            plumage noir, au bec fort, réputés charognards.</p>
+                    </div>
+
+                    <!-- 3è slide -->
+                    <div class="slide vautour">
+                        <div class="title">
+                            <h1>VAUTOUR</h1><hr>
+                        </div>
+                        <p>Le terme vautour est un nom vernaculaire désignant
+                            les rapaces diurnes nécrophages.</p>
+                    </div>
+
+                    <!-- 4è slide -->
+                    <div class="slide colombe">
+                        <div class="title">
+                            <h1>COLOMBE</h1><hr>
+                        </div>
+                        <p>Le mot colombe est un terme très général du
+                            vocabulaire courant en français qui ne correspond
+                            pas exactement à un niveau de classification
+                            scientifique.</p>
+                    </div>
+                </div>
+
+                <!-- Ce conteneur carousel_nav contient les points indicateurs pour indiquer le slide affiché à l'écran et servir aussi de boutons de navigation -->
+                <div class="carousel_nav">
+
+                    <!-- 1er point indicateur -->
+                    <div class="dot" data-slide="0"></div>
+
+                    <!-- 2è point indicateur -->
+                    <div class="dot" data-slide="1"></div>
+
+                    <!-- 3è point indicateur -->      
+                    <div class="dot" data-slide="2"></div>
+
+                    <!-- 4è point indicateur -->
+                    <div class="dot" data-slide="3"></div>
+                </div>
+
+                <!-- Ce conteneur btns contient les boutons précedent et suivant pour faire défiler les slides au clique -->
+                <div class="btns">
+
+                    <!-- Bouton précédent -->
+                    <button class="prev">←</button>
+
+                    <!-- Bouton suivant -->
+                    <button class="next">→</button>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>

@@ -1,0 +1,126 @@
+/* Je défini la couleur principale de mon projet. Avec ça, ce sera facile de changer couleur principale dans tout le projet juste en modifiant ici */
+:root {
+    --primary: #00E463;
+}
+
+/* À chaque réinitialisation, tous les éléments prennent les propriétés suivantes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+.carousel {
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Mon conteneur slides prend une longueur de 400% */
+.slides {
+    width: 400%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+}
+
+/* Chaque slide prend 25% des 400% du conteneur slides */
+.slide {
+    width: 25%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 2% 1%;
+    gap: 20px
+}
+
+/* Ici je donne le background de chaque slide individuellement */
+.ara {
+    background: radial-gradient(rgba(0, 0, 0, 0.121), rgba(0, 0, 0, 0.526)), url('../images/ara.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.corbeau {
+    background: radial-gradient(rgba(0, 0, 0, 0.121), rgba(0, 0, 0, 0.526)), url('../images/corbeau.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.vautour {
+    background: radial-gradient(rgba(0, 0, 0, 0.121), rgba(0, 0, 0, 0.526)), url('../images/vautour.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.colombe {
+    background: radial-gradient(rgba(0, 0, 0, 0.121), rgba(0, 0, 0, 0.526)), url('../images/colombe.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+h1 {
+    font-size: 4.5em;
+}
+
+hr {
+    width: 30px;
+    height: 10px;
+    background: var(--primary);
+    border: none;
+}
+
+.title {
+    display: flex;
+    align-items: end;
+    gap: 20px;
+}
+
+/* Petite description de chaque oiseau */
+p {
+    width: 20%;
+}
+
+/* Les points indicateurs */
+.carousel_nav {
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    display: flex;
+    gap: 5px
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: white;
+}
+/**/
+
+/* Les boutons de navigation */
+.btns {
+    position: absolute;
+    bottom: 10%;
+    right: 5%;
+}
+
+button {
+    padding: 25px;
+    border-radius: 10px;
+    color: white;
+    border: none;
+    background: rgba(0, 0, 0, 0.238);
+    transition: .5s ease;
+}
+
+button:hover {
+    background: var(--primary);
+}
+/**/
+
+.active{
+    background: var(--primary);
+}
